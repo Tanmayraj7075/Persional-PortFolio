@@ -1,0 +1,400 @@
+/* ==========================================
+        FADE IN
+========================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.fade-in{
+
+    animation:fadeIn .9s ease forwards;
+
+}
+
+
+/* ==========================================
+        SLIDE LEFT
+========================================== */
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-70px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+.slide-left{
+
+    animation:slideLeft 1s ease forwards;
+
+}
+
+
+/* ==========================================
+        SLIDE RIGHT
+========================================== */
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(70px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+.slide-right{
+
+    animation:slideRight 1s ease forwards;
+
+}
+
+
+/* ==========================================
+        SLIDE UP
+========================================== */
+
+@keyframes slideUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.slide-up{
+
+    animation:slideUp .9s ease forwards;
+
+}
+
+
+/* ==========================================
+        ZOOM
+========================================== */
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+.zoom-in{
+
+    animation:zoomIn .8s ease forwards;
+
+}
+
+
+/* ==========================================
+        FLOAT
+========================================== */
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.float{
+
+    animation:floating 4s ease-in-out infinite;
+
+}
+
+
+/* ==========================================
+        GLOW
+========================================== */
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:0 0 10px rgba(0,255,229,.25);
+
+    }
+
+    100%{
+
+        box-shadow:
+
+        0 0 30px rgba(0,255,229,.45),
+
+        0 0 60px rgba(255,214,10,.20);
+
+    }
+
+}
+
+.glow{
+
+    animation:glow 2s ease-in-out infinite alternate;
+
+}
+
+
+/* ==========================================
+        ROTATE
+========================================== */
+
+@keyframes rotate{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+.rotate{
+
+    animation:rotate 18s linear infinite;
+
+}
+
+
+/* ==========================================
+        PULSE
+========================================== */
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+.pulse{
+
+    animation:pulse 2.5s infinite;
+
+}
+
+
+/* ==========================================
+        BUTTON HOVER
+========================================== */
+
+.btn{
+
+    transition:.35s ease;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-6px);
+
+}
+
+
+/* ==========================================
+        CARD HOVER
+========================================== */
+
+.project-card,
+.skill-category,
+.info-box,
+.contact-card{
+
+    transition:.35s ease;
+
+}
+
+.project-card:hover,
+.skill-category:hover,
+.info-box:hover,
+.contact-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+/* ==========================================
+        IMAGE HOVER
+========================================== */
+
+.img-hover{
+
+    overflow:hidden;
+
+}
+
+.img-hover img{
+
+    transition:.5s ease;
+
+}
+
+.img-hover:hover img{
+
+    transform:scale(1.08);
+
+}
+
+
+/* ==========================================
+        LINK UNDERLINE
+========================================== */
+
+.hover-line{
+
+    position:relative;
+
+}
+
+.hover-line::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-5px;
+
+    width:0;
+
+    height:2px;
+
+    background:#00FFE5;
+
+    transition:.35s;
+
+}
+
+.hover-line:hover::after{
+
+    width:100%;
+
+}
+
+
+/* ==========================================
+        SMOOTH REVEAL
+========================================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s ease;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}

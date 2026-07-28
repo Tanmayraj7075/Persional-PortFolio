@@ -1,172 +1,954 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tanmay Raj - Portfolio</title>
-  <link rel="stylesheet" href="portfolio.css">
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tanmay Tiwari | Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
-  <!-- HEADER -->
-  <header>
-    <div class="container">
-      <h1 class="logo">Port<span>folio</span></h1>
-      <nav>
-        <ul>
-          <li><a href="#hero">Home</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#certifications">Certifications</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#marksheet">Marksheet</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
 
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-container">
-      <!-- Left Image -->
-      <div class="hero-img">
-        <img src="image/Data Analyst.jpg" alt="Tanmay raj">
-      </div>
+    <!-- =========================
+     Header Start
+    ========================= -->
+    <header class="header">
 
-      <!-- Text in Middle -->
-      <div class="hero-text">
-        <h1>Hello, I’m <span>Tanmay Raj</span></h1>
-        <p class="text-rotate">
-          <span class="text1">🥇Data Analyst 🧑‍🎓</span>
-          <span class="text2">🥈Python Developer 🧑‍🎓</span>
-          <span class="text3">🥉Full Stack Developer 🧑‍🎓</span>
-        </p>
-        <h3>Student at <span>IES</span> College of Technology, Bhopal</h3>
-        <a href="#contact" class="btn">Hire Me</a>
-      </div>
+        <div class="container nav-container">
 
-      <!-- Right Image -->
-      <div class="hero-img">
-        <img src="image/Formal.jpg" alt="Tanmay raj">
-      </div>
-    </div>
-  </section>
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Logo">
+                <span>Tanmay</span>
+            </a>
 
+            <!-- Navigation -->
+            <nav class="navbar">
 
+                <ul class="nav-links">
 
-  <!-- PROJECTS -->
-  <section id="projects">
-    <h1 class="section-title">My <span>Projects</span></h1>
-    <div class="grid-container">
-      <div class="card"><img src="Proj/Shopping.jpg" alt=""><p>ShopSpher</p></div>
-      <div class="card"><img src="Proj/AI-Resume.jpg" alt=""><p>AI Resume Analyze</p></div>
-      <div class="card"><img src="Proj/School.jpg" alt=""><p>School Management</p></div>
-      <div class="card"><img src="Proj/Student.jpg" alt=""><p>Student Management System</p></div>
-      <div class="card"><img src="Proj/Netflix.jpg" alt=""><p>Netflix Movie Analysis</p></div>
-      <div class="card"><img src="Proj/Diwali-Sale.jpg" alt=""><p>Diwali Sale Analysis</p></div>
-      <div class="card"><img src="Proj/Portfolio.jpg" alt=""><p>Portfolio Website</p></div>
-      <div class="card"><img src="Proj/School-Mng.jpg" alt=""><p>School Management System</p></div>
-      <div class="card"><img src="Proj/PowerBI.jpg" alt=""><p>Power BI</p></div>
-      <div class="card"><img src="Proj/5+.jpg" alt=""><p>More Projects</p></div>
-    </div>
-  </section>
+                    <li><a href="#home" class="active">Home</a></li>
+
+                    <li><a href="#about">About</a></li>
+
+                    <li><a href="#skills">Skills</a></li>
+
+                    <li><a href="#projects">Projects</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+            </nav>
+
+            <!-- Resume Button -->
+            <a href="assets/resume.pdf" class="btn resume-btn" target="_blank">
+                Resume
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <div class="menu-toggle" id="menu-toggle">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    
 
 
+    <!-- =========================================
+    HERO SECTION
+    ========================================= -->
 
-  <!-- SKILLS -->
-  <section id="skills">
-    <h1 class="section-title">Tech <span>Skills</span></h1>
-    <div class="grid-container">
-      <div class="card"><img src="Skill/HTML.jpg" alt="HTML"><p>HTML</p></div>
-      <div class="card"><img src="Skill/CSS.jpg" alt="CSS"><p>CSS</p></div>
-      <div class="card"><img src="Skill/JS.jpg" alt="JS"><p>JavaScript</p></div>
-      <div class="card"><img src="Skill/C++.jpg" alt="C++"><p>C++</p></div>
-      <div class="card"><img src="Skill/Python.jpg" alt="Python"><p>Python</p></div>
-      <div class="card"><img src="Skill/Flask.jpg" alt="SQL"><p>Flask</p></div>
-      <div class="card"><img src="Skill/SQL.jpg" alt="SQL"><p>SQL</p></div>
-      <div class="card"><img src="Skill/NumPy.jpg" alt="NumPy"><p>NumPy</p></div>
-      <div class="card"><img src="Skill/Pandas.jpg" alt="Pandas"><p>Pandas</p></div>
-      <div class="card"><img src="Skill/Matplotlib.jpg" alt="Matplotlib"><p>Matplotlib</p></div>
-      <div class="card"><img src="Skill/Seaborn.jpg" alt="Seaborn"><p>Seaborn</p></div>
-      <div class="card"><img src="Skill/Power_BI.jpg" alt="Power BI"><p>Power BI</p></div>
-      <div class="card"><img src="Skill/MySQL.jpg" alt="MySQL"><p>MySQL</p></div>
-      <div class="card"><img src="Skill/TiDB.jpg" alt="MySQL"><p>TiDB</p></div>
-      <div class="card"><img src="Skill/Excel.jpg" alt="Excel"><p>Excel</p></div>
+    <section id="home" class="hero">
 
-    </div>
-  </section>
+        <div class="container hero-container">
 
+            <!-- Left Content -->
+            <div class="hero-content">
 
+                <p class="hero-greeting">
+                    👋 Hello, I'm
+                </p>
 
-  <!-- CERTIFICATIONS -->
-  <section id="certifications" >
-    <h1 class="section-title">Certifica<span>tions</span></h1>
-    <div class="grid-container">
-      <div class="card"><img src="Certf/C++.jpg" alt=""><p>C++</p></div>
-      <div class="card"><img src="Certf/Python.jpg" alt=""><p>Python</p></div>
-      <div class="card"><img src="Certf/SQL.jpg" alt=""><p>SQL</p></div>
-      <div class="card"><img src="Certf/Power.BI.jpg" alt=""><p>Power BI</p></div>
-      <div class="card"><img src="Certf/Quiz.jpg" alt=""><p>Quiz-a-bit</p></div>
-      <div class="card"><img src="Certf/Atten.jpg" alt=""><p>Maximum Attendance</p></div>
-      <div class="card"><img src="Certf/Nukkar.N.jpg" alt=""><p>Inforia Event</p></div>
-    </div>
-  </section>
+                <h1 class="hero-title">
+                    Tanmay Raj
+                </h1>
+
+                <h2 class="hero-role">    
+                    <span>Full Stack Developer</span>
+                    <span class="A">Data Analyst</span>
+                    <span class="B">IT-Engineer</span>
+                </h2>
+
+                <p class="hero-description">
+
+                    I'm an aspiring Data Analyst and Full Stack Python Developer. 
+                    I love working with data, finding useful insights, and building 
+                    modern, responsive, and user-friendly web applications. 
+                    I'm always learning and improving my skills.
 
 
+                </p>
+
+                <!-- Buttons -->
+
+                <div class="hero-buttons">
+
+                    <a href="#contact" class="btn">
+                        Hire Me
+                    </a>
+
+                    <a href="assets/resume.pdf"
+                    class="btn"
+                    target="_blank">
+
+                        Download Resume
+
+                    </a>
+
+                </div>
+
+                <!-- Social Icons -->
+
+                <div class="social-icons">
+
+                    <a href="#" title="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/tanmay-raj-34b0682bb" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a href="https://github.com/Tanmayraj7075" title="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="#" title="Twitter">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Right Content -->
+
+            <div class="hero-image">
+
+                <img src="images/Me_1.jpg"
+                    alt="Profile Image"
+                    class="float">
+
+            </div>
+
+        </div>
+
+    </section>
 
 
-  <!-- ABOUT -->
-  <section id="about">
-    <h1 class="section-title">About <span>Me</span></h1>
-    <div class="about-container">
-      <div class="about-img">
-        <img src="image/myimage.jpg" alt="About Me">
-      </div>
-      <div class="about-text">
-        <p>
-          I am a passionate Data Analyst, Python Developer and Full Stack developer. 
-          Skilled in HTML || CSS || JavaScript || C++ || Python || Flask || SQL || NumPy || Pandas || Matplotlib || Seaborn || MySQL || Excel || Power BI. 
-          I enjoy working with Power BI and data visualization. 
-          I also enjoy creating user-friendly websites with beautiful designs. 
-          Always eager to explore new technologies and build impactful projects.
-        </p>
-      </div>
-    </div>
-  </section>
+    <!-- =========================================
+    ABOUT SECTION
+    ========================================= -->
+
+    <section id="about" class="about">
+
+        <div class="container">
+
+            <!-- Section Heading -->
+
+            <h2 class="section-title">
+                About Me
+            </h2>
+
+            <p class="section-subtitle">
+                Get to know me better
+            </p>
+
+            <div class="about-container">
+
+                <!-- Left Side -->
+
+                <div class="about-image">
+
+                    <img src="images/Me_2.jpg" alt="About Image">
+
+                </div>
+
+                <!-- Right Side -->
+
+                <div class="about-content">
+
+                    <h3>
+                        Strong Skill's
+                    </h3>
+
+                    <p>
+
+                        Hello! I'm <strong>Tanmay Tiwari</strong>, a passionate Full Stack
+                        Python Developer who enjoys building responsive,
+                        user-friendly, and modern web applications.
+
+                    </p>
+
+                    <p>
+
+                        I'm also an aspiring <strong>Data Analyst</strong>, 
+                        exploring data to uncover valuable insights 
+                        and create smart, data-driven solutions.
+
+                    </p>
+
+                    <!-- Information -->
+
+                    <div class="about-info">
+
+                        <div class="info-box">
+
+                            <h4>Name</h4>
+
+                            <span>Tanmay Raj</span>
+
+                        </div>
+
+                        <div class="info-box">
+
+                            <h4>Email</h4>
+
+                            <span>rajtanmay1223@gmail.com</span>
+
+                        </div>
+
+                        <div class="info-box">
+
+                            <h4>Location</h4>
+
+                            <span>India</span>
+
+                        </div>
+
+                        <div class="info-box">
+
+                            <h4>Experience</h4>
+
+                            <span>Fresher</span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Stats -->
+
+                    <div class="about-stats">
+
+                        <div class="stat-card">
+
+                            <h2>10+</h2>
+
+                            <p>Projects</p>
+
+                        </div>
+
+                        <div class="stat-card">
+
+                            <h2>10+</h2>
+
+                            <p>Technologies</p>
+
+                        </div>
+
+                        <div class="stat-card">
+
+                            <h2>100%</h2>
+
+                            <p>Dedication</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
 
 
 
-  <!-- Marksheet -->
-  <section id="marksheet" >
-    <h1 class="section-title">Mark<span>sheet</span></h1>
-    <div class="grid-container">
-      <div class="card"><img src="MarkSheet/10th.jpg" alt=""><p>10th</p></div>
-      <div class="card"><img src="MarkSheet/12th.jpg" alt=""><p>12th</p></div>
-      <div class="card"><img src="MarkSheet/8th-Sem.jpg" alt=""><p>B.Tech-8th_Sem</p></div>
-    </div>
-  </section>
+
+    <!-- =========================================
+                SKILLS SECTION
+    ========================================= -->
+
+    <section id="skills" class="skills">
+
+        <div class="container">
+
+            <!-- Section Heading -->
+
+            <h2 class="section-title">
+                My Skills
+            </h2>
+
+            <p class="section-subtitle">
+                Technologies and tools I use for makeing a Project.
+            </p>
+
+            <div class="skills-container">
+
+                <!-- Frontend -->
+
+                <div class="skill-category">
+
+                    <h3>Frontend Development</h3>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>HTML5</span>
+                            <span>95%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar html"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>CSS3</span>
+                            <span>90%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar css"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <span>85%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar js"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Backend -->
+
+                <div class="skill-category">
+
+                    <h3>Backend Development</h3>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>Python</span>
+                            <span>90%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar python"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>Flask</span>
+                            <span>88%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar flask"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>SQL</span>
+                            <span>95%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar sql"></div>
+                        </div>
+
+                    </div>
+
+                </div>
 
 
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <h1 class="section-title">Contact <span>Me</span></h1>
-    <div class="grid-container">
-      <a href="mailto:rajtanmay1223@gmail.com" class="contact-card">📧 Email <br><span>rajtanmay1223@gmail.com</span></a>
-      <a href="tel:+919546624730" class="contact-card">📱 Phone <br><span>+91 9546624730</span></a>
-      <a href="https://www.linkedin.com/in/tanmay-raj-34b0682bb/" target="_blank" class="contact-card">💼 LinkedIn <br><span>Tanmay Raj</span></a>
-      <a href="https://github.com/Tanmayraj7075" target="_blank" class="contact-card">🐙 GitHub <br><span>Tanmay Raj</span></a>
-      <!-- <a href="https://leetcode.com/u/rajtanmay/" target="_blank" class="contact-card">⚡ LeetCode <br><span>RajTanmay</span></a> -->
-      <!-- <a href="https://www.codechef.com/users/tanmay32" target="_blank" class="contact-card">🍴 CodeChef <br><span>lively_harbor</span></a> -->
-    </div>
-  </section>
 
-  <!-- FOOTER -->
-  <footer>
-    <p>© 2025 Tanmay - Portfolio | All Rights Reserved</p>
-  </footer>
+                <!-- Libraries -->
+
+                <div class="skill-category">
+
+                    <h3>Data Analysis</h3>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>NumPY & Pandas</span>
+                            <span>95%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar python"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>Matplotlib</span>
+                            <span>95%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar flask"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>Seaborn</span>
+                            <span>95%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar sql"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Database & Tools -->
+
+                <div class="skill-category">
+
+                    <h3>Database & Tools</h3>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>TiDB</span>
+                            <span>88%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar tidb"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>MySQL</span>
+                            <span>90%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar git"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>Git & GitHub</span>
+                            <span>90%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar vscode"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!--Tools -->
+
+                <div class="skill-category">
+
+                    <h3>Tools</h3>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>VS Code</span>
+                            <span>95%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar tidb"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>Power BI</span>
+                            <span>92%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar git"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+                            <span>Jupyter Notebook</span>
+                            <span>95%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar vscode"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- =========================================
+                PROJECTS SECTION
+    ========================================= -->
+
+    <section id="projects" class="projects">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                My Projects
+            </h2>
+
+            <p class="section-subtitle">
+                Here are some of the projects I've built using my technical skills and expertise.
+            </p>
+
+            <div class="projects-container">
+
+                <!-- Project 1 -->
+
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="images/ShopSphere.jpg" alt="ShopSphere">
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>ShopSphere</h3>
+
+                        <p>
+                            A responsive e-commerce website with product listings,
+                            shopping cart, secure login, and order management.
+                        </p>
+
+                        <div class="project-tech">
+
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>SQL</span>
+                            <span>TiDB</span>
+
+                        </div>
+
+                        <div class="project-buttons">
+
+                            <a href="https://shopsphere-s6tb.onrender.com/" class="btn">
+                                Live Demo
+                            </a>
+
+                            <a href="https://github.com/Tanmayraj7075/ShopSphere" class="btn">
+                                GitHub
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project 2 -->
+
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="images/Netflix.jpg" alt="Netflix Movie Analysis">
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>Netflix Movie Analysis</h3>
+
+                        <p>
+                           Cleaned the dataset, removed duplicate and missing values, analyzed 
+                           movie genres and ratings.
+                        </p>
+
+                        <div class="project-tech">
+
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>Numpy</span>
+
+                        </div>
+
+                        <div class="project-buttons">
+
+                            <a href="#" class="btn">
+                                Live Demo
+                            </a>
+
+                            <a href="https://github.com/Tanmayraj7075/Netflix_Analysis" class="btn">
+                                GitHub
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project 3 -->
+
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="images/Diwali-Sale.jpg" alt="Diwali Sale Analysis">
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>Diwali Sale Analysis</h3>
+
+                        <p>
+                          Performed data cleaning and analysis on Diwali sales data using Python and Pandas
+                        </p>
+
+                        <div class="project-tech">
+
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>Numpy</span>
+
+                        </div>
+
+                        <div class="project-buttons">
+
+                            <a href="#" class="btn">
+                                Live Demo
+                            </a>
+
+                            <a href="https://github.com/Tanmayraj7075/Diwali-Sale-Analysis" class="btn">
+                                GitHub
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+  
+
+    <!-- =========================================
+                CONTACT SECTION
+    ========================================= -->
+
+    <section id="contact" class="contact">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Contact Me
+            </h2>
+
+            <p class="section-subtitle">
+                Have a project in mind or want to work together? Feel free to contact me.
+            </p>
+
+            <div class="contact-container">
+
+                <!-- Contact Information -->
+
+                <div class="contact-info">
+
+                    <div class="contact-card">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <h3>Email</h3>
+
+                        <p>rajtanmay@gmail.com</p>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <h3>Phone</h3>
+
+                        <p>+91 9546624730</p>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <h3>Location</h3>
+
+                        <p>India</p>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <i class="fa-brands fa-linkedin"></i>
+
+                        <h3>LinkedIn</h3>
+
+                        <p><a href="https://www.linkedin.com/in/tanmay-raj-34b0682bb">Click</a></p>
+
+                    </div>
+
+                </div>
+
+                <!-- Contact Form -->
+
+                <div class="contact-form">
+
+                    <form action="#">
+
+                        <div class="input-group">
+
+                            <input
+                                type="text"
+                                placeholder="Your Name"
+                                required>
+
+                            <input
+                                type="email"
+                                placeholder="Your Email"
+                                required>
+
+                        </div>
+
+                        <input
+                            type="text"
+                            placeholder="Subject"
+                            required>
+
+                        <textarea
+                            rows="7"
+                            placeholder="Write Your Message"
+                            required></textarea>
+
+                        <button
+                            type="submit"
+                            class="btn">
+
+                            Send Message
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+
+    <!-- =========================================
+                FOOTER
+    ========================================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-container">
+
+                <!-- Logo & Description -->
+
+                <div class="footer-about">
+
+                    <h2>Tanmay<span> Raj</span></h2>
+
+                    <p>
+                        I am an aspiring Data Analyst and Full Stack Python Developer with 
+                        a passion for transforming data into meaningful insights and building 
+                        modern, responsive, and user-friendly web applications. 
+                        I enjoy solving real-world problems through data analysis 
+                        and developing efficient, scalable software solutions.
+                    </p>
+
+                </div>
+
+                <!-- Quick Links -->
+
+                <div class="footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+
+                        <li><a href="#home">Home</a></li>
+
+                        <li><a href="#about">About</a></li>
+
+                        <li><a href="#skills">Skills</a></li>
+
+                        <li><a href="#projects">Projects</a></li>
+
+                        <li><a href="#contact">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Social Links -->
+
+                <div class="footer-social">
+
+                    <h3>Follow Me</h3>
+
+                    <div class="footer-icons">
+
+                        <a href="https://github.com/Tanmayraj7075" target="_blank">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/tanmay-raj-34b0682bb" target="_blank">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+
+                        <a href="#" target="_blank">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" target="_blank">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2025 Tanmay Raj. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Back To Top -->
+
+    <button id="backToTop">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
 </body>
+
 </html>
